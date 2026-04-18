@@ -1,0 +1,18 @@
+﻿@model Lab4_Productos_C12486.Models.Producto
+
+<h2>Eliminar Producto</h2>
+
+<p>¿Está seguro que desea eliminar este producto?</p>
+
+<ul>
+    <li>Nombre: @Model.Nombre</li>
+    <li>Precio: @Model.Precio.ToString("C")</li>
+    <li>Categoría: @Model.Categoria</li>
+</ul>
+
+<form asp-action="Eliminar" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Confirmar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
+
